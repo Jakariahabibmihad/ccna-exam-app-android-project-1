@@ -1,0 +1,20 @@
+[
+  ["Basic Setup", "Both", "Global Config", "hostname <name>", "Sets the device hostname."],
+  ["Basic Setup", "Both", "Global Config", "enable secret <password>", "Configures encrypted privileged EXEC password."],
+  ["Interfaces", "Both", "Interface Config", "interface <type> <slot/port>", "Enters interface configuration mode."],
+  ["Interfaces", "Both", "Interface Config", "ip address <ip> <mask>", "Assigns an IPv4 address to an interface."],
+  ["Interfaces", "Both", "Interface Config", "no shutdown", "Enables a physical network interface."],
+  ["Switching", "Switch", "Interface Config", "switchport mode access", "Sets switchport to access mode."],
+  ["Switching", "Switch", "Interface Config", "switchport mode trunk", "Sets switchport to 802.1Q trunk mode."],
+  ["Switching", "Switch", "Interface Config", "switchport access vlan <id>", "Assigns access port to a specific VLAN."],
+  ["Routing", "Router", "Global Config", "ip route <prefix> <mask> <next-hop>", "Configures an IPv4 static route."],
+  ["Routing", "Router", "Global Config", "router ospf <process-id>", "Enables OSPF routing process."],
+  ["Services", "Router", "Global Config", "ip nat inside source list <acl> interface <int> overload", "Configures PAT (NAT Overload)."],
+  ["Services", "Both", "Global Config", "ntp server <ip>", "Configures Network Time Protocol server."],
+  ["Security", "Both", "Global Config", "line vty 0 4", "Configures Virtual Terminal lines for remote access."],
+  ["Security", "Both", "Global Config", "transport input ssh", "Restricts VTY lines to SSH connections only."],
+  ["Verification", "Both", "Privileged EXEC", "show ip interface brief", "Displays summary of interface statuses and IP addresses."],
+  ["Verification", "Both", "Privileged EXEC", "show ip route", "Displays the IPv4 routing table."],
+  ["Verification", "Switch", "Privileged EXEC", "show spanning-tree", "Displays Spanning Tree Protocol status and topology."],
+  ["Verification", "Both", "Privileged EXEC", "show running-config", "Displays current active configuration."]
+]

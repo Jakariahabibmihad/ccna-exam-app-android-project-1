@@ -1,0 +1,37 @@
+[
+  {
+    "name": "VLAN and Trunking Configuration",
+    "d": 2,
+    "level": "Beginner",
+    "desc": "Configure VLAN 10 and VLAN 20 across two switches and verify 802.1Q trunking.",
+    "verify": "show vlan brief\nshow interfaces trunk"
+  },
+  {
+    "name": "Inter-VLAN Routing (Router-on-a-Stick)",
+    "d": 2,
+    "level": "Intermediate",
+    "desc": "Configure subinterfaces on a router physical interface to route traffic between VLANs 10 and 20.",
+    "verify": "show ip route\nshow ip interface brief"
+  },
+  {
+    "name": "Single-Area OSPFv2 Configuration",
+    "d": 3,
+    "level": "Intermediate",
+    "desc": "Configure OSPF process 1 on routers R1 and R2, advertise connected subnets in area 0, and verify adjacency.",
+    "verify": "show ip ospf neighbor\nshow ip route ospf"
+  },
+  {
+    "name": "DHCPv4 Server and Relay Configuration",
+    "d": 4,
+    "level": "Intermediate",
+    "desc": "Configure IOS DHCP pool with excluded addresses and configure IP helper-address on the default gateway router.",
+    "verify": "show ip dhcp binding\nshow ip dhcp pool"
+  },
+  {
+    "name": "Standard and Extended Access Control Lists",
+    "d": 4,
+    "level": "Advanced",
+    "desc": "Implement an extended ACL to permit HTTP/HTTPS traffic while blocking Telnet to a sensitive server subnet.",
+    "verify": "show access-lists\nshow ip interface g0/0"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  [1, "What is the primary function of a Router?", "To forward packets across different IP networks based on Layer 3 routing tables."],
+  [1, "What is the difference between TCP and UDP?", "TCP is connection-oriented, reliable with ACKs and flow control. UDP is connectionless, unreliable, and low-overhead."],
+  [1, "What cable type connects two switches directly without auto-MDIX?", "Crossover cable."],
+  [2, "What protocol prevents Layer 2 switching loops?", "Spanning Tree Protocol (STP / IEEE 802.1D / 802.1w)."],
+  [2, "What is the purpose of an 802.1Q trunk?", "To carry traffic for multiple VLANs across a single physical link by inserting a 4-byte tag."],
+  [2, "What IEEE standard defines Power over Ethernet (PoE)?", "IEEE 802.3af (15.4W) and 802.3at (PoE+ 30W)."],
+  [3, "What metric does OSPF use to calculate the best path?", "Cost, based on interface bandwidth (Reference bandwidth / Interface bandwidth)."],
+  [3, "What is the function of HSRP (First Hop Redundancy Protocol)?", "Provides high availability for IP default gateways across multiple routers."],
+  [3, "What is the administrative distance of OSPF?", "110."],
+  [4, "What does NAT/PAT stand for?", "Network Address Translation / Port Address Translation."],
+  [4, "Which DNS record maps an IPv4 address to a hostname for reverse lookups?", "PTR (Pointer) record."],
+  [4, "What is the purpose of an Extended ACL?", "Filters traffic based on source IP, destination IP, protocol, and port numbers (numbers 100-199)."],
+  [5, "What data format is used in Ansible playbooks?", "YAML."],
+  [5, "What are the four core components of an effective LLM prompt in CCNA v2.0?", "Persona, Instructions, Data Classification, and Output Format."]
+]

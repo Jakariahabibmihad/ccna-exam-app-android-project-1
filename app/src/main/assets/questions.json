@@ -1,0 +1,212 @@
+[
+  {
+    "d": 1,
+    "t": "1.3",
+    "q": "Which cabling standard is used to connect two switches directly without an uplink port or auto-MDIX?",
+    "o": [
+      "Rollover cable",
+      "Straight-through cable",
+      "Crossover cable",
+      "Console cable"
+    ],
+    "a": [2],
+    "e": "Traditional 100BASE-TX switch-to-switch connections required a crossover cable (pins 1,2 crossed with 3,6), though modern Cisco switches feature auto-MDIX.",
+    "bp": "both"
+  },
+  {
+    "d": 1,
+    "t": "1.4",
+    "q": "An engineer notices excessive late collisions on a half-duplex FastEthernet link between two legacy switches. Which parameter is most likely misconfigured?",
+    "o": [
+      "VLAN trunking encapsulation",
+      "Duplex mismatch",
+      "Spanning tree priority",
+      "IP subnet mask"
+    ],
+    "a": [1],
+    "e": "A duplex mismatch (one side full-duplex, other half-duplex) leads to late collisions and severely degraded performance.",
+    "bp": "v2.0"
+  },
+  {
+    "d": 2,
+    "t": "2.2",
+    "q": "Which command ensures that a switch port actively negotiates an 802.1Q trunk using DTP?",
+    "o": [
+      "switchport mode access",
+      "switchport mode dynamic desirable",
+      "switchport nonegotiate",
+      "switchport mode trunk"
+    ],
+    "a": [1],
+    "e": "'dynamic desirable' actively attempts to convert the link to a trunk. 'switchport mode trunk' forces unconditional trunking without DTP negotiation.",
+    "bp": "both"
+  },
+  {
+    "d": 2,
+    "t": "2.4",
+    "q": "In an RSTP (IEEE 802.1w) switched network, which port role replaces the traditional STP blocking port?",
+    "o": [
+      "Root port",
+      "Designated port",
+      "Alternate port",
+      "Disabled port"
+    ],
+    "a": [2],
+    "e": "RSTP introduces the Alternate port (backup to root port) and Backup port (backup to designated port) to transition to forwarding instantly upon link failure.",
+    "bp": "both"
+  },
+  {
+    "d": 2,
+    "t": "2.6",
+    "q": "When connecting an IP phone that supplies Power over Ethernet (PoE) via IEEE 802.3af to a Cisco Catalyst switch, what is the maximum power delivered to the powered device port?",
+    "o": [
+      "7.5 W",
+      "15.4 W",
+      "30 W",
+      "60 W"
+    ],
+    "a": [1],
+    "e": "IEEE 802.3af (PoE) delivers up to 15.4W at the PSE output (approx 12.95W at the PD). 802.3at (PoE+) delivers up to 30W.",
+    "bp": "v2.0"
+  },
+  {
+    "d": 3,
+    "t": "3.3",
+    "q": "What is the default OSPF hello timer interval on a broadcast multi-access network such as Ethernet?",
+    "o": [
+      "5 seconds",
+      "10 seconds",
+      "30 seconds",
+      "60 seconds"
+    ],
+    "a": [1],
+    "e": "On OSPF broadcast and point-to-point networks, the default hello interval is 10 seconds (dead interval is 40 seconds).",
+    "bp": "both"
+  },
+  {
+    "d": 3,
+    "t": "3.4",
+    "q": "In HSRP configuration, which router becomes the Active router if priorities are equal?",
+    "o": [
+      "The router with the highest IP address",
+      "The router with the lowest IP address",
+      "The router that booted last",
+      "The router with the lowest MAC address"
+    ],
+    "a": [0],
+    "e": "If HSRP priority is tied, the router with the highest IP address on the HSRP interface wins and becomes the Active router.",
+    "bp": "both"
+  },
+  {
+    "d": 4,
+    "t": "4.1",
+    "q": "Which NAT configuration statement correctly translates internal private network 10.1.0.0/16 to public IP 203.0.113.5 using Port Address Translation (PAT)?",
+    "o": [
+      "ip nat pool MYPOOL 203.0.113.5 203.0.113.5 netmask 255.255.255.0",
+      "ip nat inside source list 1 interface GigabitEthernet0/0 overload",
+      "ip nat outside source static 10.1.0.1 203.0.113.5",
+      "ip nat translation timeout 3600"
+    ],
+    "a": [1],
+    "e": "'ip nat inside source list <acl> interface <interface> overload' enables PAT (Overload), mapping multiple private IPs to a single public IP using port numbers.",
+    "bp": "both"
+  },
+  {
+    "d": 4,
+    "t": "4.3",
+    "q": "An administrator troubleshooting mail delivery issues needs to diagnose mail exchanger records. Which DNS record type should be checked?",
+    "o": [
+      "A record",
+      "CNAME record",
+      "MX record",
+      "PTR record"
+    ],
+    "a": [2],
+    "e": "MX (Mail Exchange) records direct mail to the correct mail servers for a domain name.",
+    "bp": "v2.0"
+  },
+  {
+    "d": 4,
+    "t": "4.2",
+    "q": "A network engineer configures a DHCP pool on Cisco IOS. Which command excludes static server and gateway IPs from being leased?",
+    "o": [
+      "ip dhcp excluded-address 192.168.1.1 192.168.1.10",
+      "ip dhcp pool static-block 192.168.1.1",
+      "dhcp server exclude 192.168.1.1",
+      "ip dhcp reservation 192.168.1.1"
+    ],
+    "a": [0],
+    "e": "'ip dhcp excluded-address low-address [high-address]' prevents the DHCP server from allocating specified addresses.",
+    "bp": "v2.0"
+  },
+  {
+    "d": 4,
+    "t": "4.6",
+    "q": "Which two criteria distinguish an extended ACL from a standard ACL in Cisco IOS? (Choose two)",
+    "o": [
+      "Extended ACLs filter based on source IP only",
+      "Extended ACLs filter based on source and destination IP",
+      "Extended ACL numbers range from 100 to 199 (and 2000 to 2799)",
+      "Extended ACLs can only be placed as close to the destination as possible"
+    ],
+    "a": [1, 2],
+    "e": "Extended ACLs evaluate source and destination IP addresses as well as TCP/UDP port numbers, using numbers 100-199 and 2000-2799. Standard ACLs evaluate source IP only (1-99).",
+    "bp": "both"
+  },
+  {
+    "d": 5,
+    "t": "5.1",
+    "q": "Which network management approach utilizes centralized controllers (like Cisco DNA Center / Catalyst Center) to enforce policies and automate provisioning across the fabric?",
+    "o": [
+      "Device-by-device CLI management",
+      "Controller-based networking",
+      "Traditional SNMP polling",
+      "Local syslog monitoring"
+    ],
+    "a": [1],
+    "e": "Controller-based networking decouples the control plane into a centralized controller that manages devices programmatically.",
+    "bp": "v2.0"
+  },
+  {
+    "d": 5,
+    "t": "5.2",
+    "q": "When writing an effective prompt for an LLM network assistant, which four components should be included for optimal output quality?",
+    "o": [
+      "Data classification, output format, persona, instructions",
+      "Password, secret key, port number, community string",
+      "VLAN ID, subnet mask, gateway IP, MTU size",
+      "AS number, router ID, hello interval, dead interval"
+    ],
+    "a": [0],
+    "e": "CCNA v2.0 highlights prompt engineering components: Persona (who the AI is), Instructions (what to do), Data Classification (context data), and Output Format (JSON, markdown, table).",
+    "bp": "v2.0"
+  },
+  {
+    "d": 5,
+    "t": "5.4",
+    "q": "What is the standard data serialization format used by Ansible playbooks for network automation tasks?",
+    "o": [
+      "XML",
+      "JSON",
+      "YAML",
+      "CSV"
+    ],
+    "a": [2],
+    "e": "Ansible playbooks are written in YAML (YAML Ain't Markup Language) for human readability and structured data representation.",
+    "bp": "v2.0"
+  },
+  {
+    "d": 3,
+    "t": "3.2",
+    "q": "Configure a static route on Router A to reach subnet 192.168.10.0/24 via next-hop IP 10.0.0.2 with an administrative distance of 130. Which command is correct?",
+    "o": [
+      "ip route 192.168.10.0 255.255.255.0 10.0.0.2 130",
+      "ip route 192.168.10.0 255.255.255.0 10.0.0.2",
+      "router static 192.168.10.0 255.255.255.0 10.0.0.2 130",
+      "ip route 192.168.10.0 10.0.0.2 130"
+    ],
+    "a": [0],
+    "e": "The syntax for a floating static route with custom AD is 'ip route <prefix> <mask> <next-hop> <administrative-distance>'.",
+    "bp": "both"
+  }
+]

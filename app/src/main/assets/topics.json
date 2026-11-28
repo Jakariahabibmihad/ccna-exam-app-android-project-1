@@ -1,0 +1,177 @@
+[
+  {
+    "ref": "1.1",
+    "title": "Explain role and function of network components",
+    "blueprint": "v2.0",
+    "domainV11": 1,
+    "domainV20": 1
+  },
+  {
+    "ref": "1.2",
+    "title": "Characteristics of network topology architectures",
+    "blueprint": "v2.0",
+    "domainV11": 1,
+    "domainV20": 1
+  },
+  {
+    "ref": "1.3",
+    "title": "Physical interface and cabling types",
+    "blueprint": "v2.0",
+    "domainV11": 1,
+    "domainV20": 1
+  },
+  {
+    "ref": "1.4",
+    "title": "Identify interface and cable issues (collisions, errors, mismatch)",
+    "blueprint": "v2.0",
+    "domainV11": 1,
+    "domainV20": 1
+  },
+  {
+    "ref": "1.5",
+    "title": "Compare TCP and UDP protocols",
+    "blueprint": "v2.0",
+    "domainV11": 1,
+    "domainV20": 1
+  },
+  {
+    "ref": "2.1",
+    "title": "Configure and verify VLANs spanning multiple switches",
+    "blueprint": "v2.0",
+    "domainV11": 2,
+    "domainV20": 2
+  },
+  {
+    "ref": "2.2",
+    "title": "Configure and verify trunking on Cisco switches",
+    "blueprint": "v2.0",
+    "domainV11": 2,
+    "domainV20": 2
+  },
+  {
+    "ref": "2.3",
+    "title": "Configure and verify EtherChannel (LACP/PAgP)",
+    "blueprint": "v2.0",
+    "domainV11": 2,
+    "domainV20": 2
+  },
+  {
+    "ref": "2.4",
+    "title": "Spanning Tree Protocol operations (RSTP, PVST+)",
+    "blueprint": "v2.0",
+    "domainV11": 2,
+    "domainV20": 2
+  },
+  {
+    "ref": "2.5",
+    "title": "Wireless architectures and AP operation modes",
+    "blueprint": "v2.0",
+    "domainV11": 2,
+    "domainV20": 2
+  },
+  {
+    "ref": "2.6",
+    "title": "PoE and access-port configuration for endpoints",
+    "blueprint": "v2.0",
+    "domainV11": 2,
+    "domainV20": 2
+  },
+  {
+    "ref": "3.1",
+    "title": "Interpret router forwarding decisions",
+    "blueprint": "v2.0",
+    "domainV11": 3,
+    "domainV20": 3
+  },
+  {
+    "ref": "3.2",
+    "title": "Configure and verify IPv4 and IPv6 static routing",
+    "blueprint": "v2.0",
+    "domainV11": 3,
+    "domainV20": 3
+  },
+  {
+    "ref": "3.3",
+    "title": "Configure and verify single-area OSPFv2",
+    "blueprint": "v2.0",
+    "domainV11": 3,
+    "domainV20": 3
+  },
+  {
+    "ref": "3.4",
+    "title": "Configure and verify First Hop Redundancy Protocols (HSRP)",
+    "blueprint": "v2.0",
+    "domainV11": 3,
+    "domainV20": 3
+  },
+  {
+    "ref": "4.1",
+    "title": "Configure and verify NAT (SNAT, DNAT, PAT)",
+    "blueprint": "v2.0",
+    "domainV11": 4,
+    "domainV20": 4
+  },
+  {
+    "ref": "4.2",
+    "title": "Configure and verify DHCP client and relay on Cisco IOS",
+    "blueprint": "v2.0",
+    "domainV11": 4,
+    "domainV20": 4
+  },
+  {
+    "ref": "4.3",
+    "title": "Diagnose DNS record issues (A, AAAA, CNAME, MX, NS, PTR)",
+    "blueprint": "v2.0",
+    "domainV11": 4,
+    "domainV20": 4
+  },
+  {
+    "ref": "4.4",
+    "title": "Configure and verify NTP, SNMP, and syslog",
+    "blueprint": "v2.0",
+    "domainV11": 4,
+    "domainV20": 4
+  },
+  {
+    "ref": "4.5",
+    "title": "Configure and verify SSH remote access and password security",
+    "blueprint": "v2.0",
+    "domainV11": 5,
+    "domainV20": 4
+  },
+  {
+    "ref": "4.6",
+    "title": "Configure and verify ACLs (Standard, Extended)",
+    "blueprint": "v2.0",
+    "domainV11": 5,
+    "domainV20": 4
+  },
+  {
+    "ref": "5.1",
+    "title": "Compare five network management approaches (device, automation, IaC, cloud, controller)",
+    "blueprint": "v2.0",
+    "domainV11": 6,
+    "domainV20": 5
+  },
+  {
+    "ref": "5.2",
+    "title": "Explain AI and LLM prompt components (data classification, output format, persona, instructions)",
+    "blueprint": "v2.0",
+    "domainV11": 6,
+    "domainV20": 5
+  },
+  {
+    "ref": "5.3",
+    "title": "Describe agentic AI in network operations and automated remediation",
+    "blueprint": "v2.0",
+    "domainV11": 6,
+    "domainV20": 5
+  },
+  {
+    "ref": "5.4",
+    "title": "Configure and verify basic Ansible playbooks for network automation",
+    "blueprint": "v2.0",
+    "domainV11": 6,
+    "domainV20": 5
+  }
+]
